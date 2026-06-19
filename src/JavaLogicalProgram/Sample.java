@@ -9,7 +9,7 @@ public class Sample {
 		System.out.println("hello");
 		System.out.println("this my project");
 		System.out.println("add new feature f8");
-		system.out.println("hwwwww");
+		System.out.println("hwwwww");
 		
 
 	}
